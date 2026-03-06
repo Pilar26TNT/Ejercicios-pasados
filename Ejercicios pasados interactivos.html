@@ -1,0 +1,140 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<title>Ejercicios de Pasados - Interactivo</title>
+<style>
+  body { font-family: Arial, sans-serif; margin: 20px; line-height: 1.6; }
+  .exercise { margin-bottom: 20px; }
+  .answer { display: none; font-weight: bold; }
+  input { width: 150px; padding: 4px; margin-left: 5px; }
+  button { margin-left: 10px; }
+</style>
+</head>
+<body>
+
+<h1>Ejercicios de Pasados – Nivel B1/B2</h1>
+<p>Completa con pretérito perfecto, imperfecto o indefinido las siguientes frases:</p>
+
+<!-- Ejercicio 1 -->
+<div class="exercise">
+1. Cuando (ser, tú) <input id="ex1"> más joven, (ir, tú) <input id="ex2"> a Madrid todos los fines de semana. Ahora, ya no vas nunca.
+<button onclick="check(['eras','ibas'], ['ex1','ex2'],'ans1')">Comprobar</button>
+<span class="answer" id="ans1">Respuesta: eras, ibas</span>
+</div>
+
+<!-- Ejercicio 2 -->
+<div class="exercise">
+2. Cuando (ser, vosotros) <input id="ex3"> pequeños, una vez (ir, nosotros) <input id="ex4"> todos juntos a Madrid y (pasarlo, nosotros) <input id="ex5"> de maravilla.
+<button onclick="check(['erais','fuimos','lo pasamos'], ['ex3','ex4','ex5'],'ans2')">Comprobar</button>
+<span class="answer" id="ans2">Respuesta: erais, fuimos, lo pasamos</span>
+</div>
+
+<!-- Ejercicio 3 -->
+<div class="exercise">
+3. Los jugadores en el partido del domingo (pelearse, ellos) <input id="ex6"> en el campo. ¡Qué vergüenza!
+<button onclick="check(['se pelearon'], ['ex6'],'ans3')">Comprobar</button>
+<span class="answer" id="ans3">Respuesta: se pelearon</span>
+</div>
+
+<!-- Ejercicio 4 -->
+<div class="exercise">
+4. De joven (comprar, yo) <input id="ex7"> un coche y con él (ir, yo) <input id="ex8"> cómodamente cada día a trabajar.
+<button onclick="check(['compré','iba'], ['ex7','ex8'],'ans4')">Comprobar</button>
+<span class="answer" id="ans4">Respuesta: compré, iba</span>
+</div>
+
+<!-- Ejercicio 5 -->
+<div class="exercise">
+5. La casa que (ver, nosotros) <input id="ex9"> aquella vez (ser) <input id="ex10"> diferente. Aquella (tener) <input id="ex11"> 3 dormitorios, (ser) <input id="ex12"> muy espaciosa y (estar) <input id="ex13"> en una zona muy tranquila.
+<button onclick="check(['vimos','era','tenía','era','estaba'], ['ex9','ex10','ex11','ex12','ex13'],'ans5')">Comprobar</button>
+<span class="answer" id="ans5">Respuesta: vimos, era, tenía, era, estaba</span>
+</div>
+
+<!-- Ejercicio 6 -->
+<div class="exercise">
+6. ¿(Romperse, él) <input id="ex14"> su ventilador? ¡Compre uno nuevo y barato en “Ventifácil”!
+<button onclick="check(['se rompió'], ['ex14'],'ans6')">Comprobar</button>
+<span class="answer" id="ans6">Respuesta: se rompió</span>
+</div>
+
+<!-- Ejercicio 7 -->
+<div class="exercise">
+7. Antes (ver, yo) <input id="ex15"> mucho la tele. Ahora me conecto a Internet.
+<button onclick="check(['veía'], ['ex15'],'ans7')">Comprobar</button>
+<span class="answer" id="ans7">Respuesta: veía</span>
+</div>
+
+<!-- Ejercicio 8 -->
+<div class="exercise">
+8. Vosotros (estudiar) <input id="ex16"> hoy porque (tener, vosotros) <input id="ex17"> un examen.
+<button onclick="check(['habéis estudiado','teníais'], ['ex16','ex17'],'ans8')">Comprobar</button>
+<span class="answer" id="ans8">Respuesta: habéis estudiado, teníais</span>
+</div>
+
+<!-- Ejercicio 9 -->
+<div class="exercise">
+9. Esta mañana (llegar, ellos) <input id="ex18"> tarde a clase porque (perder, ellos) <input id="ex19"> el autobús.
+<button onclick="check(['llegaron','perdieron'], ['ex18','ex19'],'ans9')">Comprobar</button>
+<span class="answer" id="ans9">Respuesta: llegaron, perdieron</span>
+</div>
+
+<!-- Ejercicio 10 -->
+<div class="exercise">
+10. Ayer no (ir, yo) <input id="ex20"> a la fiesta porque (estar, yo) <input id="ex21"> muy cansada.
+<button onclick="check(['fui','estaba'], ['ex20','ex21'],'ans10')">Comprobar</button>
+<span class="answer" id="ans10">Respuesta: fui, estaba</span>
+</div>
+
+<!-- Ejercicio 11 -->
+<div class="exercise">
+11. Hace un rato (ver, yo) <input id="ex22"> a un chico guapísimo en la calle. (Tener, él) <input id="ex23"> el pelo moreno y (ser, él) <input id="ex24"> bastante alto. También (llevar, él) <input id="ex25"> un traje muy elegante.
+<button onclick="check(['vi','tenía','era','llevaba'], ['ex22','ex23','ex24','ex25'],'ans11')">Comprobar</button>
+<span class="answer" id="ans11">Respuesta: vi, tenía, era, llevaba</span>
+</div>
+
+<!-- Ejercicio 12 -->
+<div class="exercise">
+12. Anoche (acostarse, nosotros) <input id="ex26"> pronto porque (irse) <input id="ex27"> la luz y no (poder, nosotros) <input id="ex28"> ver la tele.
+<button onclick="check(['nos acostamos','se fue','pudimos'], ['ex26','ex27','ex28'],'ans12')">Comprobar</button>
+<span class="answer" id="ans12">Respuesta: nos acostamos, se fue, pudimos</span>
+</div>
+
+<!-- Ejercicio 13 -->
+<div class="exercise">
+13. El año pasado (viajar, yo) <input id="ex29"> a Croacia y (gustar, a mí) <input id="ex30"> un montón.
+<button onclick="check(['viajé','me gustó'], ['ex29','ex30'],'ans13')">Comprobar</button>
+<span class="answer" id="ans13">Respuesta: viajé, me gustó</span>
+</div>
+
+<!-- Ejercicio 14 -->
+<div class="exercise">
+14. ¿Tú sabes cuándo (pintar) <input id="ex31"> Picasso el cuadro “Guernica”?
+<button onclick="check(['pintó'], ['ex31'],'ans14')">Comprobar</button>
+<span class="answer" id="ans14">Respuesta: pintó</span>
+</div>
+
+<!-- Ejercicio 15 -->
+<div class="exercise">
+15. La película de anoche (empezar) <input id="ex32"> a las 10 y no (acabar) <input id="ex33"> hasta las 2 de la madrugada. ¡Qué larga!
+<button onclick="check(['empezó','acabó'], ['ex32','ex33'],'ans15')">Comprobar</button>
+<span class="answer" id="ans15">Respuesta: empezó, acabó</span>
+</div>
+
+<script>
+function check(correctAnswers, inputIds, ansId){
+  let allCorrect = true;
+  for(let i=0;i<correctAnswers.length;i++){
+    let userAnswer = document.getElementById(inputIds[i]).value.trim().toLowerCase();
+    if(userAnswer !== correctAnswers[i].toLowerCase()){
+      allCorrect = false;
+    }
+  }
+  let ansSpan = document.getElementById(ansId);
+  ansSpan.style.display = 'inline';
+  ansSpan.style.color = allCorrect ? 'green' : 'red';
+}
+</script>
+
+</body>
+</html>
